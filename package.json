@@ -1,0 +1,21 @@
+{
+  "name": "9w-bee-mail-firefly-type-iv",
+  "version": "1.0.0",
+  "description": "<p align=\"center\">   <img src=\"logo.png\" width=\"200px\" alt=\"Bee Mail Logo\"> </p>",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/corndel-swe/9w-bee-mail-Firefly-Type-IV.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/corndel-swe/9w-bee-mail-Firefly-Type-IV/issues"
+  },
+  "homepage": "https://github.com/corndel-swe/9w-bee-mail-Firefly-Type-IV#readme"
+}
